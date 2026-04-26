@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h3><i class="bi bi-question-circle"></i> Help — Lab 3</h3>
+    <p><strong>Variant 20 → 8</strong>: English language, RTF input. The
+      application performs syntactic analysis of an English document. For
+      every sentence it builds a dependency tree (spaCy en_core_web_sm),
+      shows the displaCy SVG visualisation and a token-level table with POS,
+      tag, dependency relation, head and children.</p>
+    <ol>
+      <li>Upload an RTF (also TXT/PDF/DOCX/HTML are supported) and press
+        <em>Parse</em>. The list of sentences appears on the left, the
+        dependency tree on the right.</li>
+      <li>Click any sentence in the list to display its parse and token
+        table.</li>
+      <li>For quick experiments use the «Parse sentence» textarea — the
+        result is shown in the same panels.</li>
+      <li>Save the whole parse as JSON via «Save» (folder
+        <code>saved_parses/</code>). Reuse later with «Load».</li>
+    </ol>
+    <a class="btn btn-secondary" href="/">← Back</a>
+  </div>
+</div>
+{% endblock %}

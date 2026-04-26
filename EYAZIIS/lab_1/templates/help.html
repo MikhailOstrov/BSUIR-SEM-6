@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h3><i class="bi bi-question-circle"></i> Help — Lab 1</h3>
+    <p>
+      <strong>Variant 20</strong> — English / PDF / Task 3. The application
+      builds an alphabetised dictionary of lexemes for an English text. Every
+      lexeme stores its part of speech, frequency, surface forms and the
+      collocations it participates in.
+    </p>
+    <ol>
+      <li>Click <em>Choose file</em>, pick a PDF (or TXT/RTF/DOCX) and press <em>Analyze</em>.</li>
+      <li>The lexicon is shown on the right. Use the filter panel to search by
+        lemma, restrict to a specific part of speech, set a minimum frequency
+        or show only entries that have collocations.</li>
+      <li>Click the pencil icon next to any row to edit its POS or list of
+        collocations. Click the trash icon to delete an entry.</li>
+      <li>Click <em>Save</em> to persist the current lexicon as a JSON file in
+        the <code>dictionaries/</code> folder. Reuse it later via <em>Load</em>.</li>
+      <li><em>Export CSV</em> downloads a CSV snapshot for further processing.</li>
+    </ol>
+    <h5 class="mt-3">How collocations are extracted</h5>
+    <p>
+      The text is tokenised with NLTK + spaCy. After lemmatisation and
+      stop-word removal the lemma stream is fed into NLTK's
+      <code>BigramCollocationFinder</code> and
+      <code>TrigramCollocationFinder</code>. Phrases are ranked by the
+      log-likelihood ratio. Each lemma that appears inside a top phrase
+      receives that phrase in its <code>collocations</code> list.
+    </p>
+    <a class="btn btn-secondary" href="/">← Back</a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h4 class="mb-3"><i class="bi bi-window"></i> Chat UI mockup</h4>
+    <p class="text-muted small">A static representation of how the runtime dialog system (Lab 6) will look to the user. Bootstrap 5, Bootstrap Icons.</p>
+    <div class="chat-mockup mx-auto">
+      <div class="chat-header">
+        <i class="bi bi-trophy"></i>
+        <strong>Sports Assistant</strong>
+        <span class="badge bg-success ms-auto">online</span>
+      </div>
+      <div class="chat-body">
+        <div class="msg system">
+          <div class="bubble">Hi! I am the Sports Assistant. Ask me about football, basketball, tennis, hockey, the Olympics or any famous athlete.</div>
+          <div class="time">10:00</div>
+        </div>
+        <div class="quick-replies">
+          <button class="qr">⚽ Football</button>
+          <button class="qr">🏀 Basketball</button>
+          <button class="qr">🎾 Tennis</button>
+          <button class="qr">🏒 Hockey</button>
+          <button class="qr">🥇 Olympics</button>
+        </div>
+        <div class="msg user">
+          <div class="bubble">Tell me about basketball</div>
+          <div class="time">10:01</div>
+        </div>
+        <div class="msg system">
+          <div class="bubble">
+            Basketball is a team sport invented by Dr. James Naismith in 1891. Two teams of five players try to throw a ball through the opponent's hoop. The most popular professional league is the NBA, founded in 1946.
+          </div>
+          <div class="time">10:01</div>
+        </div>
+        <div class="quick-replies">
+          <button class="qr">📜 Rules</button>
+          <button class="qr">🏟️ NBA history</button>
+          <button class="qr">⭐ Famous players</button>
+        </div>
+        <div class="msg user">
+          <div class="bubble">Who is Michael Jordan?</div>
+          <div class="time">10:02</div>
+        </div>
+        <div class="msg system">
+          <div class="bubble">
+            Michael Jordan is widely regarded as the greatest basketball player of all time. He won six NBA championships with the Chicago Bulls and was named the league MVP five times.
+          </div>
+          <div class="time">10:02</div>
+        </div>
+      </div>
+      <form class="chat-input">
+        <input type="text" placeholder="Type a message..." />
+        <button type="button" class="btn btn-pink"><i class="bi bi-send-fill"></i></button>
+      </form>
+    </div>
+    <div class="text-center mt-3">
+      <a class="btn btn-secondary" href="/">← Back</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

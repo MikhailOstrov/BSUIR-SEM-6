@@ -1,0 +1,7 @@
+body { font-family: 'Inter', system-ui, sans-serif; }
+.card { border-radius: .65rem; }
+.sent-item { cursor: pointer; }
+.sent-item:hover { background: #f5f3ff; }
+.sent-item.active { background: #ede9fe; border-left: 3px solid #5b21b6; }
+#depSvg svg { max-width: none; }
+table.table-sm td { font-size: 0.825rem; }

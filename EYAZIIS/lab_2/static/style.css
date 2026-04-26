@@ -1,0 +1,7 @@
+body { font-family: 'Inter', system-ui, sans-serif; }
+.card { border-radius: .65rem; }
+.kwic-left { text-align: right; color: #6c757d; font-family: Consolas, monospace; }
+.kwic-match { font-weight: 700; color: #146c43; font-family: Consolas, monospace; }
+.kwic-right { color: #6c757d; font-family: Consolas, monospace; }
+.doc-item { cursor: pointer; }
+.doc-item:hover { background: #f6fff8; }

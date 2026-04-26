@@ -1,0 +1,58 @@
+{
+  "01_football.txt": {
+    "title": "Football",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  },
+  "02_basketball.txt": {
+    "title": "Basketball",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  },
+  "03_tennis.txt": {
+    "title": "Tennis",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  },
+  "04_olympics.txt": {
+    "title": "Olympics",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  },
+  "05_hockey.txt": {
+    "title": "Hockey",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  },
+  "06_athletics.txt": {
+    "title": "Athletics",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  },
+  "07_swimming.txt": {
+    "title": "Swimming",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  },
+  "08_volleyball.txt": {
+    "title": "Volleyball",
+    "domain": "Sports",
+    "language": "English",
+    "author": "Public domain summary",
+    "added_at": "2026-04-15T21:12:15"
+  }
+}

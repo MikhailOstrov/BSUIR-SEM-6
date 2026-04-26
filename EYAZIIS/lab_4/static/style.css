@@ -1,0 +1,31 @@
+body { font-family: 'Inter', system-ui, sans-serif; }
+.card { border-radius: .65rem; }
+.sent-item { cursor: pointer; }
+.sent-item:hover { background: #ecfeff; }
+.sent-item.active { background: #ccfbf1; border-left: 3px solid #0f766e; }
+.entity-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  margin: 2px;
+  border-radius: 1rem;
+  background: #f0fdfa;
+  border: 1px solid #5eead4;
+  color: #134e4a;
+  font-size: 0.8rem;
+}
+.role-row {
+  border-left: 3px solid #0f766e;
+  padding: 4px 8px;
+  margin: 4px 0;
+  background: #f0fdfa;
+  border-radius: .25rem;
+  font-size: 0.85rem;
+}
+.sense-card {
+  border-left: 3px solid #14b8a6;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  background: #f0fdfa;
+  border-radius: .25rem;
+}
+#depSvg svg { max-width: none; }
