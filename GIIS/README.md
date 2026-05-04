@@ -160,12 +160,6 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
-Если на компьютере используется Python из `D:\Python`, запуск можно выполнить так:
-
-```powershell
-D:\Python\python.exe main.py
-```
-
 ## Тестирование
 
 Проверка синтаксиса:
